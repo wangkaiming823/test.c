@@ -2,6 +2,6 @@
 int main()
 {
 	int a = 0;
-	printf("hehe\n");
+	printf("hehehe1\n");
 	return 0;
 }
