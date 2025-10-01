@@ -1,0 +1,5 @@
+﻿  Test.cpp
+E:\test.c\list\list\Test.cpp(292,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  newtest.cpp
+  正在生成代码...
+  list.vcxproj -> E:\test.c\list\Debug\list.exe

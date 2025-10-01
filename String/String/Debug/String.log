@@ -1,0 +1,4 @@
+﻿  test.cpp
+E:\test.c\String\String\test.cpp(184,20): warning C4018: “<”: 有符号/无符号不匹配
+E:\test.c\String\String\test.cpp(189,20): warning C4018: “<”: 有符号/无符号不匹配
+  String.vcxproj -> E:\test.c\String\Debug\String.exe

@@ -1,0 +1,9 @@
+﻿  AVL.cpp
+E:\test.c\mapset\mapset\AVL.cpp(269,31): warning C4566: 由通用字符名称“\u2FBC”表示的字符不能在当前代码页(936)中表示出来
+E:\test.c\mapset\mapset\AVL.cpp(274,31): warning C4566: 由通用字符名称“\u2F26”表示的字符不能在当前代码页(936)中表示出来
+E:\test.c\mapset\mapset\AVL.cpp(292,5): error C2039: "InOrder": 不是 "AVLTree<int,int>" 的成员
+E:\test.c\mapset\mapset\AVL.cpp(283): message : 参见“AVLTree<int,int>”的声明
+E:\test.c\mapset\mapset\AVL.cpp(337): message : 查看对正在编译的 类 模板 实例化“AVLTree<K,V>”的引用
+E:\test.c\mapset\mapset\AVL.cpp(293,13): error C2039: "IsBalanceTree": 不是 "AVLTree<int,int>" 的成员
+E:\test.c\mapset\mapset\AVL.cpp(283): message : 参见“AVLTree<int,int>”的声明
+E:\test.c\mapset\mapset\AVL.cpp(306,9): error C2760: 语法错误: 意外标记 "标识符"，应为 ";"

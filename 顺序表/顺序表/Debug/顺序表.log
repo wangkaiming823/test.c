@@ -1,0 +1,8 @@
+﻿  list.c
+E:\test.c\顺序表\顺序表\list.c(7,15): warning C4047: “函数”:“const char *”与“int”的间接级别不同
+E:\test.c\顺序表\顺序表\list.c(7,10): warning C4024: “perror”: 形参和实参 1 的类型不同
+E:\test.c\顺序表\顺序表\list.c(19,15): warning C4047: “函数”:“const char *”与“int”的间接级别不同
+E:\test.c\顺序表\顺序表\list.c(19,10): warning C4024: “perror”: 形参和实参 1 的类型不同
+  test.c
+  正在生成代码...
+  顺序表.vcxproj -> E:\test.c\顺序表\Debug\顺序表.exe
