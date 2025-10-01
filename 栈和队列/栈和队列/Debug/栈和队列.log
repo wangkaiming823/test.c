@@ -1,0 +1,8 @@
+﻿  test.cpp
+E:\test.c\栈和队列\栈和队列\test.cpp(43,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+E:\test.c\栈和队列\栈和队列\test.cpp(70,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+E:\test.c\栈和队列\栈和队列\test.cpp(135,2): error C2953: “Less”: 类模板已经定义
+E:\test.c\栈和队列\栈和队列\test.cpp(128): message : 参见“Less”的声明
+E:\test.c\栈和队列\栈和队列\test.cpp(556,44): error C2872: “greater”: 不明确的符号
+E:\test.c\栈和队列\栈和队列\test.cpp(139,1): message : 可能是“greater”
+D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstddef(100,1): message : 或    “std::greater”

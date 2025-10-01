@@ -1,0 +1,17 @@
+﻿  Test.cpp
+E:\test.c\vector\vector\vector.h(19,1): error C2535: “bit::vector<T>::vector(void)”: 已经定义或声明成员函数
+E:\test.c\vector\vector\vector.h(15): message : 参见“bit::vector<T>::vector”的声明
+E:\test.c\vector\vector\vector.h(254): message : 查看对正在编译的 类 模板 实例化“bit::vector<T>”的引用
+E:\test.c\vector\vector\vector.h(19,1): error C2535: “bit::vector<int>::vector(void)”: 已经定义或声明成员函数
+E:\test.c\vector\vector\vector.h(15): message : 参见“bit::vector<int>::vector”的声明
+E:\test.c\vector\vector\vector.h(314): message : 查看对正在编译的 类 模板 实例化“bit::vector<int>”的引用
+E:\test.c\vector\vector\vector.h(19,1): error C2535: “bit::vector<double>::vector(void)”: 已经定义或声明成员函数
+E:\test.c\vector\vector\vector.h(15): message : 参见“bit::vector<double>::vector”的声明
+E:\test.c\vector\vector\vector.h(343): message : 查看对正在编译的 类 模板 实例化“bit::vector<double>”的引用
+E:\test.c\vector\vector\vector.h(450,10): error C2593: “operator =”不明确
+E:\test.c\vector\vector\vector.h(90,14): message : 可能是“bit::vector<int> &bit::vector<int>::operator =(bit::vector<int>)”
+E:\test.c\vector\vector\vector.h(65,14): message : 或    “bit::vector<int> &bit::vector<int>::operator =(const bit::vector<int> &)”
+E:\test.c\vector\vector\vector.h(450,10): message : 尝试匹配参数列表“(bit::vector<int>, bit::vector<int>)”时
+E:\test.c\vector\vector\vector.h(19,1): error C2535: “bit::vector<std::string>::vector(void)”: 已经定义或声明成员函数
+E:\test.c\vector\vector\vector.h(15): message : 参见“bit::vector<std::string>::vector”的声明
+E:\test.c\vector\vector\vector.h(478): message : 查看对正在编译的 类 模板 实例化“bit::vector<std::string>”的引用
